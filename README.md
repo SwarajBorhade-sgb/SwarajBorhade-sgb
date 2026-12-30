@@ -20,7 +20,7 @@ I enjoy solving analytical problems, uncovering trends, and building tools that 
 ---
 
 ### 🚀 Currently:
-- 🧠 Learning advanced analytics with **R, SQL, Power BI, and Python**
+- 🧠 Learning advanced analytics with **Excel, SQL, Power BI, and Python**
 - 📊 Building dashboards that deliver business value
 - 🎯 Preparing for full-time opportunities in **data analytics / business intelligence**
 
